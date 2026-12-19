@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"classifieds-dm","name":"Lqita","niche":{"en":"Classified ads","fr":"Petites annonces","ar":"الإعلانات المبوبة"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
